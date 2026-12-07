@@ -1,0 +1,8 @@
+# Tinder for Quantumult X
+# 用法: Quantumult X > 右下角风车 > 分流 > 引用 > 右上角 + 粘贴下面这个文件的链接, 策略选你的代理节点组
+# 下面两条已覆盖 App 全部流量: api.gotinder.com、images-ssl.gotinder.com、data.gotinder.com、keepalive.gotinder.com、static-assets.gotinder.com、imageupload.gotinder.com, 以及 tinder.com 网页版
+HOST-SUFFIX,tinder.com,PROXY
+HOST-SUFFIX,gotinder.com,PROXY
+# --- 仅在用 Facebook / Google 登录卡住时, 取消下面两行的注释再启用, 平时不用开 ---
+# HOST-SUFFIX,facebook.com,PROXY
+# HOST-SUFFIX,googleapis.com,PROXY
