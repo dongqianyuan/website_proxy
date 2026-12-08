@@ -18,12 +18,12 @@ host-suffix, apple-relay.fastly-edge.com, PROXY
 host-suffix, cp4.cloudflare.com, PROXY
 
 # --- ChatGPT 扩展 (Apple Intelligence 内置, 用于 Siri / 写作工具) ---
-host-suffix, chatgpt.com, PROXY
-host-suffix, openai.com, PROXY
-host-suffix, oaistatic.com, PROXY
+#host-suffix, chatgpt.com, PROXY
+#host-suffix, openai.com, PROXY
+#host-suffix, oaistatic.com, PROXY
 
 # --- 模型下载 (首次下载 / 更新模型 / 换语言包时用) ---
 # 注意: xp.apple.com 同时也是系统更新用的域名, 如果你用 REJECT 屏蔽系统更新,
 # 下载模型时要先把那条 REJECT 暂时关掉或改成这条 PROXY, 下完再改回 REJECT
-host, configuration.apple.com, PROXY
-host, xp.apple.com, PROXY
+# host, configuration.apple.com, PROXY
+# host, xp.apple.com, PROXY
